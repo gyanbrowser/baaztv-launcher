@@ -1,0 +1,23 @@
+# Keystore & Secrets
+*.jks
+*.keystore
+keystore.properties
+local.properties
+
+# Gradle & Build Outputs
+.gradle/
+build/
+app/build/
+*.apk
+*.ap_
+*.aab
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+captures/
+.cxx/
+
+# Raw Source Assets
+assets_source/

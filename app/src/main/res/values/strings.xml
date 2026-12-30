@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BaazTV Launcher</string>
+    <string name="brand_title">BaazTV</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_inputs">Inputs</string>
+    <string name="tab_themes">Themes</string>
+    <string name="tab_tools">TV Tools</string>
+    <string name="tab_settings">Settings</string>
+    <string name="all_apps_chevron">⌄  All Apps</string>
+    <string name="no_inputs_msg">No external HDMI / TV inputs detected on this device.</string>
+</resources>
